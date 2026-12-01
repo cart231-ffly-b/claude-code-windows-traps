@@ -53,7 +53,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\repro-traps.ps1
 | T11 | `-Include` is ignored with `-LiteralPath` | the `.md` came back too |
 | T12 | backticks inside `"..."` become newlines or tabs | a newline appeared |
 | T13 | a file being written shows 0 bytes (under AppData) | listed 0, actual 5,000,000 |
-| T14 | `claude -p --allowedTools X "prompt"` swallows the prompt | `Input must be provided ...` |
+| T14 | `claude -p --allowedTools X "prompt"` swallows the prompt | `Input must be provided ...` (2.1.333: `... was read as a value of --allowedTools`) |
 | T15 | a Python hook that denies every write lets one through into a folder with a non-ASCII name | `hook called=True written=True` (2026-10-24, Claude Code 2.1.310) |
 | T16 | a hook `command` written as an unquoted backslash path (`C:\...\deny.cmd`) never starts: Git Bash eats the backslashes, exit 127, and the write goes through | quoted `C:/` path blocked, `C:\` path `written=True` (2026-11-24, Claude Code 2.1.330) |
 

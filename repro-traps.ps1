@@ -134,7 +134,7 @@ if (-not $SkipSlow) {
 # T14 claude: prompt after --allowedTools is swallowed
 if (-not $SkipClaude) {
     $o14 = (& claude -p --allowedTools Read 'say hi' 2>&1 | Out-String)
-    Add 'T14' 'claude -p --allowedTools X "prompt" swallows the prompt' ($o14 -match 'Input must be provided') (($o14.Trim() -split "`n")[0])
+    Add 'T14' 'claude -p --allowedTools X "prompt" swallows the prompt' ($o14 -match 'Input must be provided|was read as a value of') (($o14.Trim() -split "`n")[0])
 
     # T15 a Python PreToolUse hook that denies every write, reading stdin as text (json.load(sys.stdin)):
     # stdin is decoded with the ANSI code page, a non-ASCII path breaks the JSON, the hook exits 1

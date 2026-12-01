@@ -38,7 +38,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\repro-traps.ps1
 | T11 | `-LiteralPath` と `-Include` を組むと絞り込みが効かない | `.md` も返った |
 | T12 | `"..."` の中のバッククォートが改行やタブになる | 改行が入った |
 | T13 | 書き込み中のファイルが 0 バイトに見える（AppData の下） | 一覧 0、実際 5,000,000 |
-| T14 | `--allowedTools` の後ろのプロンプトが飲み込まれる | `Input must be provided ...` |
+| T14 | `--allowedTools` の後ろのプロンプトが飲み込まれる | `Input must be provided ...`（2.1.333 では `... was read as a value of --allowedTools`） |
 | T15 | 全部拒否する Python のフックが、日本語の名前のフォルダへの書き込みだけを通す | `hook called=True written=True`（2026-10-24、Claude Code 2.1.310） |
 | T16 | フックの `command` を、囲まない `\` 区切りのパス（`C:\...\deny.cmd`）で書くと、Git Bash が `\` を消してフックが起動せず（終了コード 127）、書き込みが通る | `"C:/..."` は止まり、`C:\...` は `written=True`（2026-11-24、Claude Code 2.1.330）。直し方: `/` 区切りにして `"` で囲み、`"onFailure": "block"` を付ける |
 
