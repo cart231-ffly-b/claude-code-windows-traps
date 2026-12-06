@@ -58,6 +58,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\repro-traps.ps1
 
 - https://payhip.com/b/bRnDJ
 
+Claude Code が動かす前に、取り返しのつかない削除と git の命令を止めるフック「Airbag」も、有料で出しています。対象は、家のフォルダ・ドライブの根・作業中のフォルダの削除と、main への強制 push です。危ない命令は、動かす前に聞きます（Payhip、$27。説明は英語、メッセージと手順書は日本語と英語）。このスクリプトには要りません。
+
+- https://payhip.com/b/gmRG9
+
 ## プライバシー
 
 - 個人データを集めない・保存しない・送らない。通信も利用状況の送信もしません。

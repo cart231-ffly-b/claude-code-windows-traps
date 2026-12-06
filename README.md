@@ -104,6 +104,8 @@ A longer write-up (Japanese book on Zenn, chapters 0-4 free): https://zenn.dev/k
 
 The author also sells **cc-win-kit** ($19), which adds a write guard for Claude Code, an unattended runner and a doctor that scans your files for these traps: https://payhip.com/b/bRnDJ . This repository works on its own without it.
 
+The author also sells **Airbag** ($27), a Claude Code hook for Windows that blocks deletes and git commands you can't undo (home folder, drive root, the project folder, a force push to `main`) before they run, and asks first about risky ones: https://payhip.com/b/gmRG9 . Also not needed for this repository.
+
 ## License
 
 MIT ([LICENSE](LICENSE)).
